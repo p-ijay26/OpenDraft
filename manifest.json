@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Open Draftback",
+  "name": "OpenDraft",
   "version": "0.1.0",
   "description": "Replay the revision history of a Google Doc as a timeline you can scrub and play.",
   "permissions": [],

@@ -1,10 +1,10 @@
 // Adds a "Playback" button to Google Docs that opens the viewer in a new tab.
 (function () {
   const m = location.pathname.match(/\/document\/d\/([^/]+)/);
-  if (!m || document.getElementById("open-draftback-btn")) return;
+  if (!m || document.getElementById("opendraft-btn")) return;
   const docId = m[1];
   const btn = document.createElement("button");
-  btn.id = "open-draftback-btn";
+  btn.id = "opendraft-btn";
   btn.textContent = "▶ Playback";
   Object.assign(btn.style, {
     position: "fixed", right: "16px", bottom: "16px", zIndex: 99999,

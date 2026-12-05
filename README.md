@@ -1,4 +1,4 @@
-# Open Draftback
+# OpenDraft
 
 An open-source Chrome extension that replays a Google Doc's revision history: scrub or play back every edit.
 
